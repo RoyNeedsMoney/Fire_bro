@@ -1,69 +1,200 @@
-# Fire_bro — B-Movie Meme Lab 🔥🎬
+<div align="center">
 
-**English** | [繁體中文](README.zh-TW.md)
+**English** · [繁體中文](README.zh-TW.md)
 
-> *NO BUDGET. NO LOGIC. JUST EXPLOSIONS.*
+</div>
 
-Fire_bro is an iOS app that turns your selfie videos into over-the-top B-movie memes. Record a clip, or pick one from your photo library. Choose a meme style and the app tracks your face and eyes, then adds effects, sound and a color grade on top. When it's done you can give your "masterpiece" a ridiculous title, print a retro movie poster for it, and save it to your own B-movie vault.
+---
 
-## Features
+<div align="center">
 
-- **Record or import**: Shoot with the camera, pick a video from your Photos library, or try the bundled sample video.
-- **Face and eye tracking**: Uses the Vision framework to follow your face and eyes across the video so effects stay attached to you.
-- **8 meme styles**:
+<sub>SLIDE 01 / 08 · TITLE</sub>
 
-  | Style | Description |
-  | --- | --- |
-  | 浪漫戀愛 (Romantic Love) | Dreamy romance overlay with a sappy sax soundtrack |
-  | womenchi | Eye-tracked tear effect with a matching sound |
-  | huss huss huss | POV captions, screen shake and a phonk beat |
-  | 我的眼睛有閃電 (Lightning Eyes) | Lightning shooting out of your eyes |
-  | 爆炸版 (Explosion) | Dun-dun-dun countdown, a big KABOOM, then sunglasses drop in |
-  | 尖下巴 (Pointy Chin) | Face-warp effect |
-  | 大嘴巴 (Big Mouth) | Face-warp effect |
-  | 尖鼻子 (Pointy Nose) | Face-warp effect |
+<img src="docs/images/pink-legend.png" width="220" alt="Pink Legend mascot">
 
-- **Meme mixing studio**: A mixing-console-style screen for sound timing, fade-ins and other edit settings.
-- **Video export**: Renders the effects and mixed audio into a new video file you can save or share.
-- **Premiere studio**:
-  - *TITLE-O-MATIC 3000*: generates absurd movie titles and taglines, or lets you type your own.
-  - *Poster printing press*: renders a retro VHS-style movie poster from a frame of your video.
-- **MY B-MOVIE VAULT**: A local collection of your saved memes and their posters.
-- **Pink Legend**: The app's mascot, who comments on what you're doing.
+<sub>THE PINK LEGEND PRESENTS</sub>
 
-## Project structure
+# 🎬 幹片生成器 · B-MOVIE MEME LAB.
+
+### 💥 Your video needs an explosion! 💥
+
+**BAD MOVIES. GOOD MEMES. ABSOLUTE CHAOS.**
+
+<sub>NO BUDGET. NO LOGIC. JUST EXPLOSIONS.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 02 / 08 · THE PITCH</sub>
+
+## 🤔 The Problem
+
+**Selfie videos are boring.**
+
+<br>
+
+## ⚡ The Solution
+
+**Turn any 15-second clip into an over-the-top B-movie meme.**
+
+Face tracking 👀 · Explosions 💥 · Sound effects 🔊 · Movie posters 🎞️
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 03 / 08 · THE APP</sub>
+
+## 📱 Meet the Home Screen
+
+</div>
+
+<table align="center">
+<tr>
+<td width="45%" align="center">
+<img src="docs/images/home.png" width="300" alt="Home screen">
+</td>
+<td width="55%">
+
+### 🎥 ROLL CAMERA!
+Record up to **15 seconds**, or import a clip from Photos.
+
+### 🔥 CHOOSE YOUR CHAOS!
+Pick one of **8 meme styles**.
+
+### 🗄️ MY B-MOVIE VAULT
+Every masterpiece you save, in one place.
+
+### 😎 Pink Legend
+The mascot who comments on everything you do.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 04 / 08 · HOW IT WORKS</sub>
+
+## 🛠️ 4 Steps to a Masterpiece
+
+| 1️⃣ | 2️⃣ | 3️⃣ | 4️⃣ |
+| :---: | :---: | :---: | :---: |
+| **🎥 RECORD** | **🔥 CHOOSE** | **🎛️ MIX** | **🎞️ PREMIERE** |
+| Shoot or import a clip | Pick a meme style | Adjust sound timing and fades | Name it, print a poster, save it |
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 05 / 08 · CHOOSE YOUR CHAOS</sub>
+
+## 🔥 8 Meme Styles
+
+| Style | What happens |
+| :---: | :--- |
+| 💕 **浪漫戀愛** Romantic Love | Dreamy pink romance with a sappy sax soundtrack |
+| 😭 **womenchi** | Tears that follow your eyes |
+| 🕺 **huss huss huss** | POV captions, screen shake and a phonk beat |
+| ⚡ **我的眼睛有閃電** Lightning Eyes | Lightning shoots out of your eyes |
+| 💥 **爆炸版** Explosion | Dun-dun-dun → KABOOM → sunglasses drop in 😎 |
+| 🗡️ **尖下巴** Pointy Chin | Face warp |
+| 👄 **大嘴巴** Big Mouth | Face warp |
+| 🤥 **尖鼻子** Pointy Nose | Face warp |
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 06 / 08 · PREMIERE STUDIO</sub>
+
+## 🎞️ Every Bad Movie Needs a Worse Name
+
+| 🎰 TITLE-O-MATIC 3000 | 🖨️ Poster Printing Press | 🗄️ MY B-MOVIE VAULT |
+| :---: | :---: | :---: |
+| Generates absurd titles and taglines, or type your own | Prints a retro VHS-style poster from a frame of your video | Keeps your memes and posters on your phone |
+
+<br>
+
+> *STARRING YOU · DIRECTED BY CHAOS · BUDGET $87 · RATED B*
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>SLIDE 07 / 08 · UNDER THE HOOD</sub>
+
+## ⚙️ Tech Stack
+
+| Layer | Built with |
+| :---: | :--- |
+| 🖼️ UI | SwiftUI, with a hand-made B-movie poster theme |
+| 📷 Capture | AVFoundation camera + PhotosUI import |
+| 👀 Tracking | Vision face and eye detection, frame by frame |
+| ✨ Effects | Core Animation overlays, face warp, color grading |
+| 🎬 Export | AVFoundation video and audio composition |
+
+<details>
+<summary><b>📂 Project files</b></summary>
+<br>
 
 | File | Purpose |
 | --- | --- |
-| `MyApp.swift` / `ContentView.swift` | App entry point, home screen, playback flow and meme style definitions |
-| `CameraRecorder.swift` | Camera capture, photo library import and sample video |
-| `EyeTrackingVideoPlayer.swift` / `FaceTrackTimeline.swift` | Video playback with Vision face and eye tracking |
-| `RomanticLoveEffect.swift`, `HussHussHussEffect.swift`, `EyeStyleEffects.swift`, `ExplosionEffect.swift`, `FaceWarpEffect.swift` | Code for each meme effect |
+| `ContentView.swift` | Home screen, playback flow, meme styles |
+| `CameraRecorder.swift` | Camera, Photos import, sample video |
+| `EyeTrackingVideoPlayer.swift` · `FaceTrackTimeline.swift` | Playback with face and eye tracking |
+| `*Effect.swift` · `EyeStyleEffects.swift` | The meme effects |
 | `StyleColorGrade.swift` | Color grading for each style |
-| `VideoAudioExporter.swift` | Composites video, effects and audio for export |
-| `PlaybackStudioComponents.swift` | Mixing studio UI components |
-| `PremiereStudioView.swift`, `MovieTitleGenerator.swift`, `MoviePoster.swift` | Title generator and poster rendering |
-| `BMovieVault.swift` / `VaultView.swift` | Local vault storage and the vault screen |
-| `BMovieTheme.swift`, `HomeScreenComponents.swift`, `PinkLegend.swift` | B-movie visual theme, home screen components and mascot |
-| `*.mp3`, `*.gif`, `*.mp4` | Sound effects, stickers and the sample video |
+| `VideoAudioExporter.swift` | Video and audio export |
+| `PlaybackStudioComponents.swift` | Mixing studio UI |
+| `PremiereStudioView.swift` · `MovieTitleGenerator.swift` · `MoviePoster.swift` | Titles and posters |
+| `BMovieVault.swift` · `VaultView.swift` | The vault |
+| `BMovieTheme.swift` · `HomeScreenComponents.swift` · `PinkLegend.swift` | Theme, home screen, mascot |
 
-## Requirements
+</details>
 
-- macOS with a recent version of Xcode
-- An iPhone running a recent version of iOS. Camera recording needs a real device; the simulator can only use imported or sample videos.
+</div>
 
-## Getting started
+---
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/RoyNeedsMoney/Fire_bro.git
-   ```
-2. Open `Final.xcodeproj` in Xcode.
-3. Under **Signing & Capabilities**, choose your own development team.
-4. Pick your iPhone (or a simulator) and press **Run** (⌘R).
-5. Allow camera, microphone and photo library access when asked.
+<div align="center">
 
-## Notes
+<sub>SLIDE 08 / 08 · ROLL CAMERA!</sub>
 
-- This is a final project made for learning purposes.
-- The sound effects and GIFs are meme assets that belong to their original creators. They are used here for non-commercial, educational purposes only.
+## 🎬 Try It Yourself
+
+</div>
+
+```bash
+git clone https://github.com/RoyNeedsMoney/Fire_bro.git
+```
+
+1. Open **`Final.xcodeproj`** in Xcode
+2. Choose your team under **Signing & Capabilities**
+3. Pick an iPhone and press **Run** (⌘R)
+4. Allow camera, microphone and photo access
+
+<div align="center">
+
+<sub>📱 Camera recording needs a real iPhone. The simulator can use imported or sample videos.</sub>
+
+<br><br>
+
+### 🙏 THANKS FOR WATCHING
+
+<sub>A final project made for learning. Sound effects and GIFs belong to their original creators and are used for non-commercial educational purposes only.</sub>
+
+</div>
